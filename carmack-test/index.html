@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam: John Carmack - Academic Portal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="exam-portal">
+        <header class="exam-header">
+            <div class="exam-title">
+                Portal Exam System <span style="color: #cbd5e1; margin: 0 10px;">|</span> 
+                <span style="color: #64748b; font-weight: 500;">English Certification: John Carmack Case Study</span>
+            </div>
+        </header>
+
+        <div class="exam-body">
+            <aside class="exam-nav">
+                <button class="task-nav-btn active" data-target="task-1">
+                    <span>Task 1: Headlines</span>
+                    <div class="task-status"></div>
+                </button>
+                <button class="task-nav-btn" data-target="task-2">
+                    <span>Task 2: Multiple Choice</span>
+                    <div class="task-status"></div>
+                </button>
+                <button class="task-nav-btn" data-target="task-3">
+                    <span>Task 3: Use of English</span>
+                    <div class="task-status"></div>
+                </button>
+                <button class="task-nav-btn" data-target="task-4">
+                    <span>Task 4: Grammar</span>
+                    <div class="task-status"></div>
+                </button>
+                
+                <div style="margin-top: auto; padding-top: 20px; border-top: 1px solid #f1f5f9;">
+                    <div style="font-size: 0.8rem; color: #64748b; margin-bottom: 4px;">SYSTEM STATUS</div>
+                    <div style="font-size: 0.8rem; font-weight: 500; color: #10b981;">CONNECTED & SYNCING</div>
+                </div>
+            </aside>
+
+            <main class="task-content">
+                <div class="task-container">
+                    
+                    <!-- Task 1 -->
+                    <section id="task-1" class="task-section active">
+                        <h2 class="section-title"><span class="badge">TASK 1</span> Reading & Matching</h2>
+                        <p style="color: #64748b; margin-bottom: 2rem;">Read the texts below. Match choices (A-H) to (1-5). There are three choices you do not need to use.</p>
+                        
+                        <div id="matching-container">
+                            <!-- JS populated -->
+                        </div>
+                    </section>
+
+                    <!-- Task 2 -->
+                    <section id="task-2" class="task-section" style="display: none;">
+                        <h2 class="section-title"><span class="badge">TASK 2</span> Reading Comprehension</h2>
+                        <div class="reading-passage">
+                            When John Carmack was developing the game Quake in the mid-1990s, he faced a massive technical wall. Previous titles like Doom used clever 2D tricks to simulate a 3D environment, but Quake required a true, fully realized 3D world where players could look freely in any direction. The standard personal computers of that era simply lacked the processing power to render such complex environments smoothly. To solve this, Carmack had to invent a completely new way of calculating graphics, resulting in an algorithm known as "binary space partitioning" (BSP), which pre-calculated how light and surfaces interacted before the game even loaded.
+                            <br><br>
+                            His dedication during this development period was legendary. Carmack would often work in complete isolation, sometimes spending days in his office without leaving or talking to anyone. He preferred a distraction-free environment, famously using a custom keyboard with no letters printed on the keys to force himself to touch-type flawlessly. This intense, laser-like focus allowed him to solve mathematical rendering problems that other seasoned developers considered completely impossible at the time.
+                            <br><br>
+                            The release of Quake in 1996 was a watershed moment. It didn't just sell millions of copies; it revolutionized online multiplayer gaming. The game's network code was so well-optimized that it allowed players to compete against each other over the slow dial-up internet connections of the 1990s without significant lag. This technical miracle gave birth to the phenomenon of e-sports, clans, and global competitive gaming tournaments.
+                            <br><br>
+                            Moreover, Carmack's decision to eventually license the Quake engine allowed other studios to build their own games without starting from scratch. Legendary titles like Half-Life were built directly upon the foundation of Carmack's code. By sharing his underlying technology, he didn't just create a hit game; he built the essential tools that powered an entire decade of digital entertainment.
+                        </div>
+
+                        <div id="q2-container">
+                            <!-- JS populated -->
+                        </div>
+                    </section>
+
+                    <!-- Task 3 -->
+                    <section id="task-3" class="task-section" style="display: none;">
+                        <h2 class="section-title"><span class="badge">TASK 3</span> Use of English</h2>
+                        <div class="reading-passage">
+                            Creating a game engine from scratch is a massive (11) <span id="s11"></span>. John Carmack is known for his ability to write highly efficient (12) <span id="s12"></span>, squeezing maximum performance out of limited computer hardware. In the early 90s, PCs were not designed for fast-paced 3D games. However, Carmack (13) <span id="s13"></span> new algorithms that allowed for smooth rendering of 3D environments.
+                            <br><br>
+                            His work on the Quake engine was a turning (14) <span id="s14"></span> in the industry. It was one of the first engines to use true 3D models instead of 2D sprites. This innovation required a deep (15) <span id="s15"></span> of mathematics and physics. Many modern game developers consider Carmack to be a true (16) <span id="s16"></span> because his ideas fundamentally changed how interactive media is (17) <span id="s17"></span>.
+                            <br><br>
+                            Furthermore, his dedication to the community by releasing his work for (18) <span id="s18"></span> has helped educate a whole generation of software engineers. He believes that knowledge should be shared rather than (19) <span id="s19"></span> hidden. Today, he continues to (20) <span id="s20"></span> the boundaries of what is possible in technology.
+                        </div>
+                    </section>
+
+                    <!-- Task 4 -->
+                    <section id="task-4" class="task-section" style="display: none;">
+                        <h2 class="section-title"><span class="badge">TASK 4</span> Grammar & Structures</h2>
+                        <div class="reading-passage">
+                            John Carmack (21) <span id="s21"></span> born on August 20, 1970. Since he was a teenager, he (22) <span id="s22"></span> fascinated by computers. Before he became famous, he (23) <span id="s23"></span> a lot of time programming on his Apple II computer. If he (24) <span id="s24"></span> so dedicated to coding, he wouldn't have achieved such incredible success.
+                            <br><br>
+                            Many people say that the video game industry (25) <span id="s25"></span> completely different today without his contributions. Currently, new technologies (26) <span id="s26"></span> developed based on the foundational concepts he introduced decades ago. When he was working on Doom, he (27) <span id="s27"></span> sleep for days to finish the game on time.
+                            <br><br>
+                            He is the man (28) <span id="s28"></span> vision brought us modern 3D gaming. Even though he has accomplished so much, he never stops (29) <span id="s29"></span> new things. By the time he retires, he (30) <span id="s30"></span> an undeniable mark on multiple industries, from gaming to aerospace.
+                        </div>
+                    </section>
+
+                </div>
+            </main>
+        </div>
+
+        <footer class="exam-footer">
+            <div id="exam-stats" style="margin-right: auto; color: #64748b; font-size: 0.9rem;">
+                Completed: 0 / 30 questions
+            </div>
+            <button class="btn btn-secondary" id="prev-btn">PREVIOUS TASK</button>
+            <button class="btn btn-primary" id="next-btn">NEXT TASK</button>
+            <button class="btn btn-primary" id="final-submit-btn" style="display: none; background: #10b981;">SUBMIT EXAM</button>
+        </footer>
+    </div>
+
+    <!-- Results Modal -->
+    <div class="results-modal" id="results-modal">
+        <div class="results-card">
+            <h2 style="font-size: 1.5rem; margin-bottom: 2rem;">Exam Submission Complete</h2>
+            <div style="font-size: 3rem; font-weight: 700; color: #3b82f6; margin-bottom: 1rem;" id="final-score">0/30</div>
+            <p style="color: #64748b; margin-bottom: 2rem;" id="final-comment"></p>
+            <button class="btn btn-primary" style="width: 100%;" onclick="location.reload()">TRY AGAIN</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
